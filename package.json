@@ -33,7 +33,7 @@
     "test:docker": "node scripts/smoke-docker.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1"
   },
